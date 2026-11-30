@@ -11,4 +11,7 @@ import { GamemodeCard } from './gamemode-card/gamemode-card.component';
 })
 export class Gamemodes {
   public gamemodes: GameMode[] = CARDS;
+  public showAlert(mode: string) {
+    alert('Has seleccionat el mode: ' + mode);
+  }
 }

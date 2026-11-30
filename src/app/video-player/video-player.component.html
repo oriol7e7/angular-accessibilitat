@@ -1,4 +1,4 @@
-<div class="media">
+<div class="media flex flex-col gap-1">
   <h2 class="text-2xl">Video del token</h2>
   <video #video controls preload="none" poster="/images/poster-video.webp">
     <source data-format="webm" type="video/webm" />
@@ -7,9 +7,11 @@
     <track kind="captions" src="/video/subtitles.vtt" srclang="en" label="Anglès" default />
     El teu navegador no admet vídeos HTML5.
   </video>
-
-  <p>
-    <strong>Reaccio al aconseguir el token</strong> · amb subtítols
-    en angles.
-  </p>
+  <p><strong>Reaccio al aconseguir el token</strong> · amb subtítols en angles.</p>
+  <button
+    class="px-4.5 py-3 text-sm lg:text-m font-bold rounded-md bg-yellow-300 text-gray-800 transition-all hover:cursor-pointer hover:opacity-80"
+    (click)="video.play()"
+  >
+    Reproduir (ref. HTML)
+  </button>
 </div>

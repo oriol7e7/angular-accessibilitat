@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, input, output } from '@angular/core';
 import { GameMode } from '../../model/GameMode';
 
 @Component({
@@ -9,4 +9,8 @@ import { GameMode } from '../../model/GameMode';
 })
 export class GamemodeCard {
   public mode = input.required<GameMode>();
+  public selected = output<string>();
+  public onModeSelected(modeName: string) {
+    this.selected.emit(modeName);
+  }
 }
