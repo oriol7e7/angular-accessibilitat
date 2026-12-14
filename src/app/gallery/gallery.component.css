@@ -1,0 +1,36 @@
+.gallery-section {
+  width: 100%;
+  max-width: 1440px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  width: 100%;
+}
+
+.gallery figure {
+  min-width: 0;
+}
+
+.gallery img,
+.gallery picture {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
