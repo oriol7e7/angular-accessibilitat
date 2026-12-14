@@ -27,3 +27,12 @@ h6 {
   letter-spacing: -0.04em;
   color: inherit;
 }
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+video:focus-visible {
+  outline: 3px solid #ffd54a;
+  outline-offset: 3px;
+}
