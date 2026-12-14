@@ -2,10 +2,13 @@
   id="hero"
   class="w-full py-8 px-4 flex flex-col gap-2 justify-center items-start lg:gap-10"
 >
-  <h2 id="info" class="text-3xl">Contacta amb nosaltres</h2>
+  <h2 id="contact-title" class="text-3xl">Contacta amb nosaltres</h2>
   <form class="w-70 flex flex-col gap-4 self-center">
     <label for="name">Nom:*</label>
     <input
+      id="name"
+      name="name"
+      autocomplete="name"
       class="font-normal border-2 border-gray-300 bg-white text-gray-900 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 rounded-sm px-1.5 py-2 outline-0 invalid:border-red-500 valid:border-green-300 focus:border-yellow-300"
       type="text"
       placeholder="John Doe"
@@ -13,6 +16,9 @@
     />
     <label for="email">Email:*</label>
     <input
+      id="email"
+      name="email"
+      autocomplete="email"
       class="font-normal border-2 border-gray-300 bg-white text-gray-900 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 rounded-sm px-1.5 py-2 outline-0 invalid:border-red-500 valid:border-green-300 focus:border-yellow-300"
       type="email"
       placeholder="johndoe@gmail.com"
@@ -20,19 +26,23 @@
     />
     <label for="info">Asumpte:*</label>
     <input
+      id="info"
+      name="subject"
       class="font-normal border-2 border-gray-300 bg-white text-gray-900 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 rounded-sm px-1.5 py-2 outline-0 invalid:border-red-500 valid:border-green-300 focus:border-yellow-300"
       type="text"
       placeholder="Consulta interessant"
       required
     />
-    <label for="msg">Missage:*</label>
-    <input
-      class="font-normal border-2 border-gray-300 bg-white text-gray-900 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 rounded-sm px-1.5 py-2 outline-0 invalid:border-red-500 valid:border-green-300 focus:border-yellow-300"
-      type="text"
-      placeholder="Perque la web es tan xula?"
+    <label for="msg">Missatge:*</label>
+    <textarea
+      id="msg"
+      name="message"
+      class="min-h-24 font-normal border-2 border-gray-300 bg-white text-gray-900 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 rounded-sm px-1.5 py-2 outline-0 invalid:border-red-500 valid:border-green-300 focus:border-yellow-300"
+      placeholder="Per què la web és tan xula?"
       required
-    />
+    ></textarea>
     <button
+      type="submit"
       class="px-4 py-2 text-black bg-yellow-300 rounded-md cursor-pointer hover:opacity-90 dark:text-gray-900"
     >
       Envia

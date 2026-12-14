@@ -7,8 +7,12 @@
     <track kind="captions" src="/video/subtitles.vtt" srclang="en" label="Anglès" default />
     El teu navegador no admet vídeos HTML5.
   </video>
-  <p><strong>Reaccio al aconseguir el token</strong> · amb subtítols en angles.</p>
+  <p id="video-description">
+    <strong>Reaccio al aconseguir el token</strong> · amb subtítols en angles.
+  </p>
   <button
+    type="button"
+    aria-describedby="video-description"
     class="px-4.5 py-3 text-sm lg:text-m font-bold rounded-md bg-yellow-300 text-gray-800 transition-all hover:cursor-pointer hover:opacity-80"
     (click)="video.play()"
   >

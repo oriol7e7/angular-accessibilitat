@@ -1,6 +1,7 @@
 <button
   type="button"
   (click)="onModeSelected(mode().title)"
+  [attr.aria-label]="'Seleccionar el mode ' + mode().title"
   class="flex w-full flex-col rounded-sm shadow-md text-left transition-all hover:-translate-y-2 bg-gray-200 text-gray-900 dark:bg-gray-800 dark:text-gray-100"
 >
   <img class="w-full rounded-t-sm" [src]="mode().img" alt="" />

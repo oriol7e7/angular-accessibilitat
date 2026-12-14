@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
@@ -8,7 +8,10 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   templateUrl: './navigation-list.component.html',
 })
 export class NavigationList {
+  public isDark = signal(document.documentElement.classList.contains('dark'));
+
   public toggleDark() {
     document.documentElement.classList.toggle('dark');
+    this.isDark.set(document.documentElement.classList.contains('dark'));
   }
 }
